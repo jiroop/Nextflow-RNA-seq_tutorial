@@ -1,0 +1,60 @@
+gitignore# Nextflow work directory
+work/
+
+# Nextflow log and metadata
+.nextflow/
+.nextflow.log*
+.nextflow.pid
+
+# Nextflow reports
+*.html
+timeline*.html
+report*.html
+trace*.txt
+dag*.dot
+
+# Results directories
+results/
+
+# Large data files (optional - remove if you want to track test data)
+# data/reads/*.fastq.gz
+# data/genome.fa
+# data/*.tar.gz
+
+# Container images
+*.sif
+*.img
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Compressed files (optional)
+*.zip
+*.gz
+*.tar
+*.tgz
+
+# Genome files
+*.fa
